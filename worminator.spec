@@ -1,6 +1,6 @@
 Name:		worminator
 Version:	3.0R2.1
-Release:	8
+Release:	9
 Summary:	Sidescrolling platform and shoot 'em up action game
 Group:		Games/Arcade
 License:	GPLv2+
